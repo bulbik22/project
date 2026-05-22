@@ -1,0 +1,16 @@
+.events-board {
+    width: 100%;
+    min-height: 520px;
+    background-color: #F8E8FA;
+    border: 3px solid #D479F5;
+    border-radius: 10px;
+    padding: 35px;
+    box-sizing: border-box;
+    margin-bottom: 45px;
+}
+
+.events-board__placeholder {
+    margin: 0;
+    font-size: 36px;
+    color: #2B0738;
+}

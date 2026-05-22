@@ -1,0 +1,20 @@
+@import "blocks/entry.css";
+@import "blocks/dashboard.css";
+@import "blocks/events-board.css";
+@import "blocks/sidebar-menu.css";
+@import "blocks/sidebar-profile.css";
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url("../fonts/Montserrat-Regular.ttf") format('truetype');
+    font-style: normal;
+    font-weight: normal;
+    
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url("../fonts/Montserrat-Light.ttf") format('truetype');
+    font-style: normal;
+    font-weight: 300px;
+    
+}
