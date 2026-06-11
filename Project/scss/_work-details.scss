@@ -1,0 +1,146 @@
+.work-content {
+    width: 100%;
+    background-color: $color-bg;
+    border: 3px solid $color-accent;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    &__header {
+        padding: 20px 35px;
+        font-size: 32px;
+        color: $color-dark;
+        border-bottom: 3px solid $color-accent;
+        box-sizing: border-box;
+
+        @media (max-width: 950px) {
+            font-size: 26px;
+            padding: 15px 25px;
+        }
+        @media (max-width: 750px) {
+            font-size: 22px;
+            padding: 12px 20px;
+        }
+        @media (max-width: 500px) {
+            font-size: 18px;
+            padding: 10px 15px;
+        }
+    }
+
+    &__body {
+        min-height: 250px;
+        padding: 35px;
+        box-sizing: border-box;
+
+        
+        @media (max-width: 750px) {
+            min-height: 180px;
+            padding: 20px;
+        }
+        @media (max-width: 500px) {
+            min-height: 130px;
+            padding: 15px;
+        }
+    }
+}
+
+/* Блок комментариев */
+.work-comments {
+    width: 100%;
+    background-color: $color-bg;
+    border: 3px solid $color-accent;
+    border-radius: 10px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    &__body {
+        min-height: 120px;
+        display: flex;
+        align-items: center;
+        justify-content: center; 
+        padding: 20px;
+        box-sizing: border-box;
+
+        @media (max-width: 750px) {
+            min-height: 90px;
+            padding: 15px;
+        }
+        @media (max-width: 500px) {
+            min-height: 70px;
+            padding: 10px;
+        }
+    }
+
+    &__empty {
+        color: $color-accent-dark; 
+        font-size: 24px;
+        margin: 0;
+        text-align: center;
+
+        @media (max-width: 950px) { font-size: 20px; }
+        @media (max-width: 750px) { font-size: 18px; }
+        @media (max-width: 500px) { font-size: 14px; }
+    }
+
+    &__form {
+        display: flex; 
+        border-top: 3px solid $color-accent; 
+    }
+
+    &__input {
+        flex-grow: 1; 
+        background: transparent;
+        border: none;
+        padding: 15px 35px;
+        font-size: 28px;
+        color: $color-dark;
+        font-family: $font-secondary;
+        outline: none;
+        box-sizing: border-box;
+        
+        &::placeholder {
+            color: $color-accent-dark; 
+            opacity: 0.8;
+        }
+
+        @media (max-width: 950px) {
+            font-size: 22px;
+            padding: 12px 25px;
+        }
+        @media (max-width: 750px) {
+            font-size: 18px;
+            padding: 10px 20px;
+        }
+        @media (max-width: 500px) {
+            font-size: 15px;
+            padding: 10px 12px;
+        }
+    }
+
+    &__submit {
+        background: transparent;
+        border: none;
+        border-left: 3px solid $color-accent; 
+        padding: 0 35px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: opacity 0.2s ease;
+
+        &:hover {
+            opacity: 0.7;
+        }
+
+        @media (max-width: 950px) { padding: 0 25px; }
+        @media (max-width: 750px) { padding: 0 20px; }
+        @media (max-width: 500px) { 
+            padding: 0 15px; 
+            svg {
+                width: 20px;
+                height: 20px;
+            }
+        }
+    }
+}

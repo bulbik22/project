@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Просмотр работы</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="dashboard">
+        <aside class="dashboard__sidebar">
+            <nav class="sidebar-menu">
+                <ul class="sidebar-menu__list">
+                    <li class="sidebar-menu__item">Список мероприятий</li>
+                    <li class="sidebar-menu__item">Мои работы</li>
+                    <li class="sidebar-menu__item sidebar-menu__item--active">Очередь проверок</li>
+                    <li class="sidebar-menu__item">Результаты</li>
+                </ul>
+            </nav>
+            <div class="sidebar-profile">
+                <span class="sidebar-profile__text">Профиль</span>
+                <svg class="sidebar-profile__arrow" width="32" height="18" viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 2L12 12L22 2" stroke="#2B0738" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+        </aside>
+
+        <section class="dashboard__content">
+            <button type="button" class="dashboard__burger" id="burgerBtn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <h1 class="dashboard__title">Работа...</h1>
+
+            <div class="work-content">
+                <div class="work-content__header">Содержимое работы</div>
+                <div class="work-content__body">
+                    </div>
+            </div>
+
+            <div class="work-comments">
+                <div class="work-comments__body">
+                    <p class="work-comments__empty">Здесь пока нет комментариев</p>
+                </div>
+                <form action="#" class="work-comments__form">
+                    <input type="text" class="work-comments__input" placeholder="Комментировать...">
+                    <button type="submit" class="work-comments__submit">
+                        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2 30L30 16L2 2V13L22 16L2 19V30Z" fill="#2B0738"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const burgerBtn = document.getElementById('burgerBtn');
+        const sidebar = document.querySelector('.dashboard__sidebar');
+
+        burgerBtn.addEventListener('click', () => {
+            burgerBtn.classList.toggle('dashboard__burger--open');
+            sidebar.classList.toggle('dashboard__sidebar--open');
+        });
+
+        const menuItems = document.querySelectorAll('.sidebar-menu__item, .sidebar-profile');
+        menuItems.forEach(item => {
+            item.addEventListener('click', () => {
+                burgerBtn.classList.remove('dashboard__burger--open');
+                sidebar.classList.remove('dashboard__sidebar--open');
+            });
+        });
+    </script>
+</body>
+</html>

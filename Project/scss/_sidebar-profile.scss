@@ -1,0 +1,13 @@
+.sidebar-profile{
+    background-color: $color-bg;
+    padding: 14px 19px;
+    border-radius: 10px;
+    &:hover{
+        opacity: 0.8;
+    }
+    &__text{
+        font-size: 43.2px;
+        line-height: 50px;
+
+    }
+}
