@@ -1,0 +1,75 @@
+.entry {
+    display: grid;
+    grid-template-columns: 1fr;
+    
+    &__title {
+        margin: 0;
+        padding: 0;
+        font-family: $font-secondary;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 61px;
+        text-align: center;
+        color: $color-dark;
+        line-height: 71px;
+    }
+
+    form {
+        margin-top: 13px;
+        display: inline-flex;
+        flex-direction: column;
+        justify-self: center;
+        
+        background-color: $color-bg;
+        padding-left: 37px;
+        padding-right: 37px;
+    }
+
+    &__lable {
+        text-align-last: left;
+        margin-top: 24px;
+        margin-bottom: 24px;
+        font-family: $font-secondary;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 46px;
+        line-height: 71px;
+        color: $color-dark;
+    }
+
+    input {
+        width: 501px;
+        height: 69px;
+        border-radius: 10px;
+        border: 0px;
+        font-size: 25px;
+        color: $color-accent;
+        outline: none;
+    }
+
+    &__btn {
+        align-self: center;
+        margin-top: 43px;
+        margin-bottom: 43px;
+        padding: 5px 29px;
+        font-size: 46px;
+        font-family: $font-secondary;
+        background-color: $color-accent;
+        border-radius: 10px;
+        border: 0;
+    }
+
+    &__btn-reg {
+        margin-top: 43px;
+        margin-bottom: 43px;
+        padding: 5px 29px;
+        font-size: 46px;
+        font-family: $font-secondary;
+        color: $color-accent-dark;
+        background-color: $color-bg;
+        border-radius: 10px;
+        border: 0;
+        width: 288px;
+        justify-self: center;
+    }
+}

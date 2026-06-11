@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Результаты</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="dashboard">
+        <aside class="dashboard__sidebar">
+            <nav class="sidebar-menu">
+                <ul class="sidebar-menu__list">
+                    <li class="sidebar-menu__item">Список мероприятий</li>
+                    <li class="sidebar-menu__item">Мои работы</li>
+                    <li class="sidebar-menu__item">Очередь проверок</li>
+                    <li class="sidebar-menu__item sidebar-menu__item--active">Результаты</li>
+                </ul>
+            </nav>
+            <div class="sidebar-profile">
+                <span class="sidebar-profile__text">Профиль</span>
+                <svg class="sidebar-profile__arrow" width="32" height="18" viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 2L12 12L22 2" stroke="#2B0738" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+        </aside>
+
+        <section class="dashboard__content">
+            <button type="button" class="dashboard__burger" id="burgerBtn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <h1 class="dashboard__title">Результаты</h1>
+
+            <div class="results-board">
+                <input type="radio" name="results-tab" id="tab-events" class="results-board__radio" checked>
+                <input type="radio" name="results-tab" id="tab-works" class="results-board__radio">
+
+                <div class="results-board__tabs">
+                    <label for="tab-events" class="results-board__tab">Мои Проверки</label>
+                    <label for="tab-works" class="results-board__tab">Мои работы</label>
+                </div>
+
+                <div class="results-board__content results-board__content--events">
+                    <details class="results-board__item" open>
+                        <summary class="results-board__summary">
+                            <span class="results-board__item-title">Работа которую я проверил</span>
+                            <svg class="results-board__item-icon" width="20" height="12" viewBox="0 0 20 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L10 10L19 1" stroke="#2B0738" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </summary>
+                        <div class="results-board__item-details">
+                            <p>Пусто</p>
+                        </div>
+                    </details>
+                </div>
+
+                <div class="results-board__content results-board__content--works">
+                    <details class="results-board__item" open>
+                        <summary class="results-board__summary">
+                            <span class="results-board__item-title">Моя работа...</span>
+                            <svg class="results-board__item-icon" width="20" height="12" viewBox="0 0 20 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L10 10L19 1" stroke="#2B0738" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </summary>
+                        <div class="results-board__item-details">
+                            <p>Проверил: bombom777</p>
+                        </div>
+                    </details>
+
+                    <details class="results-board__item">
+                        <summary class="results-board__summary">
+                            <span class="results-board__item-title">. . .</span>
+                            <svg class="results-board__item-icon" width="20" height="12" viewBox="0 0 20 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L10 10L19 1" stroke="#2B0738" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </summary>
+                        <div class="results-board__item-details">
+                            <p>. . .</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const burgerBtn = document.getElementById('burgerBtn');
+        const sidebar = document.querySelector('.dashboard__sidebar');
+
+        burgerBtn.addEventListener('click', () => {
+            burgerBtn.classList.toggle('dashboard__burger--open');
+            sidebar.classList.toggle('dashboard__sidebar--open');
+        });
+
+        const menuItems = document.querySelectorAll('.sidebar-menu__item, .sidebar-profile');
+        menuItems.forEach(item => {
+            item.addEventListener('click', () => {
+                burgerBtn.classList.remove('dashboard__burger--open');
+                sidebar.classList.remove('dashboard__sidebar--open');
+            });
+        });
+    </script>
+</body>
+</html>

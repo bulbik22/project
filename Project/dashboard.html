@@ -26,6 +26,12 @@
         </aside>
 
         <section class="dashboard__content">
+            <button type="button" class="dashboard__burger" id="burgerBtn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
             <h1 class="dashboard__title">Список мероприятий</h1>
             <div class="events-board">
                 <p class="events-board__placeholder">Мероприятие.......</p>
@@ -33,12 +39,28 @@
             <button type="button" class="dashboard__btn-create">
                 <span class="dashboard__btn-text">Создать мероприятие</span>
                 <svg class="dashboard__btn-icon" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-<line x1="21.6" y1="43.2002" x2="21.6" y2="0.00019455" stroke="#2B0738" stroke-width="4.8"/>
-<line y1="21.6" x2="43.2" y2="21.6" stroke="#2B0738" stroke-width="4.8"/>
-</svg>
-
+                    <line x1="22" y1="0" x2="22" y2="44" stroke="#2B0738" stroke-width="6"/>
+                    <line x1="0" y1="22" x2="44" y2="22" stroke="#2B0738" stroke-width="6"/>
+                </svg>
             </button>
         </section>
     </main>
+
+    <script>
+        const burgerBtn = document.getElementById('burgerBtn');
+        const sidebar = document.querySelector('.dashboard__sidebar');
+
+        burgerBtn.addEventListener('click', () => {
+            burgerBtn.classList.toggle('dashboard__burger--open');
+            sidebar.classList.toggle('dashboard__sidebar--open');
+        });
+        const menuItems = document.querySelectorAll('.sidebar-menu__item, .sidebar-profile');
+        menuItems.forEach(item => {
+            item.addEventListener('click', () => {
+                burgerBtn.classList.remove('dashboard__burger--open');
+                sidebar.classList.remove('dashboard__sidebar--open');
+            });
+        });
+    </script>
 </body>
 </html>
